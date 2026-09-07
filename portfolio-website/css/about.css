@@ -1,0 +1,35 @@
+/* ============================================================
+   about.css — Styles specific to about.php
+   ============================================================ */
+
+/* ── About Section ── */
+.about-section { padding: 20px 0 60px; }
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 40px;
+}
+.about-text h2 { margin-bottom: 15px; font-size: 1.6rem; }
+.about-text p { color: var(--text-muted); margin-bottom: 15px; }
+.about-details { margin-top: 25px; display: flex; flex-direction: column; gap: 15px; }
+.detail-item { display: flex; align-items: center; gap: 15px; }
+.detail-item i { font-size: 1.5rem; color: var(--primary-color); }
+.detail-item h4 { font-size: 1rem; }
+.detail-item p { margin: 0; font-size: 0.85rem; }
+
+.info-card {
+    background: var(--bg-card);
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+}
+.info-card h3 { margin-bottom: 15px; font-size: 1.2rem; }
+.info-card ul { list-style: none; }
+.info-card li { margin-bottom: 12px; color: var(--text-muted); display: flex; align-items: center; gap: 10px; }
+.info-card li i { color: var(--primary-color); }
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+    .about-grid { grid-template-columns: 1fr; text-align: center; }
+    .about-details { align-items: center; }
+}

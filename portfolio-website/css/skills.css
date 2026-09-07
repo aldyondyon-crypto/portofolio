@@ -1,0 +1,89 @@
+/* ============================================================
+   skills.css — Styles specific to skills.php
+   ============================================================ */
+
+/* ── Skills Section ── */
+.skills-section {
+    padding: 20px 0 60px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.skill-category {
+    background: var(--bg-card);
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    /* Transisi agar pergerakan hover halus */
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efek saat kursor diarahkan ke kotak */
+.skill-category:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary-color);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.category-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.category-header i {
+    font-size: 1.3rem;
+    color: var(--primary-color);
+}
+
+.skill-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+
+.progress-bar {
+    background: var(--bg-light);
+    height: 8px;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress {
+    background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+    height: 100%;
+    width: 0%;
+    border-radius: 4px;
+    /* Kunci transisi animasi pergerakan bar agar mulus */
+    transition: width 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+/* Efek Kedalaman 3D Kartu */
+.project-card, 
+.skill-category, 
+.stat-card {
+    transform-style: preserve-3d;
+    transition: transform 0.1s ease-out;
+}
+
+.project-card .project-content,
+.skill-category .skill-list,
+.stat-card h3 {
+    transform: translateZ(25px);
+}
+
+.project-card .project-img-placeholder,
+.skill-category .category-header {
+    transform: translateZ(35px);
+}
